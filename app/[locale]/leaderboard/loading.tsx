@@ -2,23 +2,12 @@ import { Skeleton } from "@/components/ui/skeleton";
 
 export default function LeaderboardLoading() {
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8">
-      <div className="mb-6">
-        <Skeleton className="h-8 w-64" />
-        <Skeleton className="mt-2 h-5 w-96" />
-      </div>
-      <div className="space-y-4">
-        <div className="flex gap-2">
-          <Skeleton className="h-9 w-40 rounded-md" />
-          <Skeleton className="h-9 w-40 rounded-md" />
-        </div>
-        <div className="overflow-hidden rounded-lg border">
-          <Skeleton className="h-10 w-full rounded-none" />
-          {Array.from({ length: 10 }).map((_, i) => (
-            <Skeleton key={i} className="h-12 w-full rounded-none border-t" />
-          ))}
-        </div>
-      </div>
+    <div className="mx-auto max-w-[96rem] px-4 pt-6 pb-12 lg:px-6">
+      <Skeleton className="h-18 w-full max-w-md" />
+      <Skeleton className="mt-2 h-5 w-64" />
+      <Skeleton className="mt-4 h-20 w-full sm:h-9 sm:w-88" />
+      <Skeleton className="mt-12 h-14 w-full max-w-lg" />
+      <Skeleton className="mt-5 h-154 w-full" />
     </div>
   );
 }
