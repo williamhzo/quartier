@@ -2,21 +2,13 @@ import { Skeleton } from "@/components/ui/skeleton";
 
 export default function MapLoading() {
   return (
-    <div className="relative h-[calc(100dvh-3.5rem)] bg-muted/50">
-      <div className="absolute top-3 left-3 z-10 flex gap-2">
-        <Skeleton className="h-9 w-40 rounded-md" />
-        <Skeleton className="h-9 w-40 rounded-md" />
+    <div className="grid gap-6 px-4 py-6 lg:h-[calc(100dvh-3.5rem)] lg:grid-cols-[23rem_minmax(0,1fr)] lg:gap-10 lg:px-6 xl:grid-cols-[25rem_minmax(0,1fr)]">
+      <div className="flex min-h-0 flex-col gap-4">
+        <Skeleton className="h-18 w-60" />
+        <Skeleton className="h-9 w-full" />
+        <Skeleton className="min-h-0 flex-1 max-lg:hidden" />
       </div>
-      <div className="absolute right-3 bottom-3 z-10 w-48 rounded-lg border bg-white/80 p-3">
-        <Skeleton className="mb-2 h-3 w-20" />
-        <div className="space-y-1.5">
-          <Skeleton className="h-2.5 w-full rounded-full" />
-          <div className="flex justify-between">
-            <Skeleton className="h-2 w-6" />
-            <Skeleton className="h-2 w-6" />
-          </div>
-        </div>
-      </div>
+      <Skeleton className="max-lg:aspect-2/1" />
     </div>
   );
 }

@@ -4,8 +4,7 @@ import { localeAlternates, localizeUrl, xDefaultUrl } from "@/lib/i18n-url";
 import { searchParamsCache } from "@/lib/search-params";
 import { arrondissementName } from "@/lib/arrondissements";
 import { loadArrondissements } from "@/lib/data";
-import { loadBoundaries, loadContextBoundaries, loadSeine } from "@/lib/geo";
-import { ParisMapDynamic as ParisMap } from "@/components/map/paris-map-dynamic";
+import { Explore } from "@/components/explore/explore";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -32,7 +31,14 @@ export async function generateMetadata({ params, searchParams }: Props) {
         url: canonicalUrl,
         locale: locale === "fr" ? "fr_FR" : "en_US",
         siteName: "Quartier",
-        images: [{ url: `/api/og/${arr}`, width: 1200, height: 630, type: "image/png" }],
+        images: [
+          {
+            url: `/api/og/${arr}`,
+            width: 1200,
+            height: 630,
+            type: "image/png",
+          },
+        ],
       },
       twitter: {
         card: "summary_large_image" as const,
@@ -54,23 +60,12 @@ export default async function MapPage({ params, searchParams }: Props) {
   await searchParamsCache.parse(searchParams);
 
   const t = await getTranslations({ locale, namespace: "map" });
-  const [arrondissements, boundaries, contextBoundaries, seine] =
-    await Promise.all([
-      loadArrondissements(),
-      loadBoundaries(),
-      loadContextBoundaries(),
-      loadSeine(),
-    ]);
+  const arrondissements = await loadArrondissements();
 
   return (
     <>
       <h1 className="sr-only">{t("h1")}</h1>
-      <ParisMap
-        arrondissements={arrondissements}
-        boundaries={boundaries}
-        contextBoundaries={contextBoundaries}
-        seine={seine}
-      />
+      <Explore arrondissements={arrondissements} />
     </>
   );
 }

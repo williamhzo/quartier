@@ -42,9 +42,6 @@
     "business": "Business owner"
   },
   "map": {
-    "title": "Paris Map",
-    "compositeScore": "Total",
-    "dimensionsLabel": "Dimensions",
     "h1": "Paris Arrondissements Map"
   },
   "leaderboard": {
@@ -156,5 +153,58 @@
     "noData": "Data not yet available",
     "loading": "Loading...",
     "close": "Close"
+  },
+  "explore": {
+    "for": {
+      "tourist": "For a tourist",
+      "youngPro": "For a young professional",
+      "family": "For a family",
+      "business": "For a business owner",
+      "housing": "For cheaper homes",
+      "income": "For higher incomes",
+      "safety": "For less reported crime",
+      "transport": "For metro and RER",
+      "nightlife": "For a night out",
+      "greenSpace": "For green space",
+      "noise": "For quieter streets",
+      "amenities": "For everyday services",
+      "culture": "For culture",
+      "sports": "For sports"
+    },
+    "winner": "it’s the {ordinal}.",
+    "countsMost": "What counts most: {list}.",
+    "rankedBy": "Ranked by {measure}.",
+    "measures": {
+      "housing": "median price per m², cheapest first",
+      "income": "median household income, highest first",
+      "safety": "reported crimes per 1,000 residents, fewest first",
+      "transport": "metro and RER stations per km²",
+      "nightlife": "restaurants and bars per km²",
+      "greenSpace": "park area per resident",
+      "noise": "share of residents exposed to road noise, lowest first",
+      "amenities": "pharmacies, doctors, schools, gyms and cinemas per km²",
+      "culture": "cultural venues per km²",
+      "sports": "sports facilities per km²"
+    },
+    "units": {
+      "housing": "/ m²",
+      "income": "/ household",
+      "safety": "/ 1,000 people",
+      "transport": "stations/km²",
+      "nightlife": "venues/km²",
+      "greenSpace": "m²/resident",
+      "noise": "exposed",
+      "amenities": "services/km²",
+      "culture": "venues/km²",
+      "sports": "facilities/km²"
+    },
+    "rankBy": "Rank by",
+    "overall": "Overall score",
+    "legend": "Darker ranks higher",
+    "place": "Selected arrondissement",
+    "plaque": "{ordinal} arr.",
+    "standing": "#{rank} of {total}, scoring {score} out of 100",
+    "extremes": "Strongest on {best} (#{bestRank}), weakest on {worst} (#{worstRank}).",
+    "fullProfile": "Full profile"
   }
 }
