@@ -53,6 +53,7 @@ Everything is from French government's open data:
 - Sports facilities: [Data ES](https://equipements.sports.gouv.fr/explore/assets/data-es/) (Ministry of Sports). [API](https://equipements.sports.gouv.fr/api/explore/v2.1/catalog/datasets/data-es/records), also on [data.gouv.fr](https://www.data.gouv.fr/datasets/recensement-des-equipements-sportifs-espaces-et-sites-de-pratiques)
 - Nightlife: [Base SIRENE stock files](https://www.data.gouv.fr/fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/) for restaurants, bars, cafes
 - Arrondissement boundaries: [opendata.paris.fr](https://opendata.paris.fr/explore/dataset/arrondissements/)
+- Home page map: [quartiers](https://opendata.paris.fr/explore/dataset/quartier_paris/) and [the Seine](https://opendata.paris.fr/explore/dataset/plan-de-voirie-voies-deau/), drawn once by `bun data:map`
 
 ## Contributing
 

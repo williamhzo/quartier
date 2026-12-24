@@ -42,9 +42,6 @@
     "business": "Entrepreneur"
   },
   "map": {
-    "title": "Carte de Paris",
-    "compositeScore": "Total",
-    "dimensionsLabel": "Score",
     "h1": "Carte des arrondissements de Paris"
   },
   "leaderboard": {
@@ -156,5 +153,58 @@
     "noData": "Données pas encore disponibles",
     "loading": "Chargement...",
     "close": "Fermer"
+  },
+  "explore": {
+    "for": {
+      "tourist": "Pour un touriste",
+      "youngPro": "Pour un jeune actif",
+      "family": "Pour une famille",
+      "business": "Pour un entrepreneur",
+      "housing": "Pour se loger moins cher",
+      "income": "Pour les revenus",
+      "safety": "Pour la sécurité",
+      "transport": "Pour le métro et le RER",
+      "nightlife": "Pour sortir le soir",
+      "greenSpace": "Pour les espaces verts",
+      "noise": "Pour le calme",
+      "amenities": "Pour les services du quotidien",
+      "culture": "Pour la culture",
+      "sports": "Pour le sport"
+    },
+    "winner": "c’est le {ordinal}.",
+    "countsMost": "Ce qui compte le plus : {list}.",
+    "rankedBy": "Classement : {measure}.",
+    "measures": {
+      "housing": "prix médian au m², du moins cher au plus cher",
+      "income": "revenu médian des ménages, du plus haut au plus bas",
+      "safety": "délits enregistrés pour 1 000 habitants, du plus bas au plus haut",
+      "transport": "stations de métro et RER par km²",
+      "nightlife": "restaurants et bars par km²",
+      "greenSpace": "surface de parcs par habitant",
+      "noise": "part des habitants exposés au bruit routier, de la plus faible à la plus forte",
+      "amenities": "pharmacies, médecins, écoles, salles de sport et cinémas par km²",
+      "culture": "lieux culturels par km²",
+      "sports": "équipements sportifs par km²"
+    },
+    "units": {
+      "housing": "/ m²",
+      "income": "/ ménage",
+      "safety": "/ 1 000 hab.",
+      "transport": "stations/km²",
+      "nightlife": "adresses/km²",
+      "greenSpace": "m²/habitant",
+      "noise": "exposés",
+      "amenities": "services/km²",
+      "culture": "lieux/km²",
+      "sports": "équip./km²"
+    },
+    "rankBy": "Classer par",
+    "overall": "Score global",
+    "legend": "Plus foncé, mieux classé",
+    "place": "Arrondissement sélectionné",
+    "plaque": "{ordinal} arr.",
+    "standing": "#{rank} sur {total}, avec un score de {score} sur 100",
+    "extremes": "Point fort : {best} (#{bestRank}). Point faible : {worst} (#{worstRank}).",
+    "fullProfile": "Fiche complète"
   }
 }
