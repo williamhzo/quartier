@@ -84,47 +84,51 @@
   },
   "detail": {
     "backToMap": "Retour à la carte",
-    "scores": "Scores",
-    "rawValues": "Valeurs brutes",
-    "viewDetails": "Voir le détail",
-    "viewFull": "Voir la fiche complète",
     "share": "Copier le lien",
     "copied": "Copié !",
-    "outOf": "sur 20",
+    "overall": "Au général",
+    "overallMeasure": "les dix critères, à poids égal",
+    "median": "La médiane parisienne est de {value}.",
+    "score": "Score",
+    "scoreValue": "{score} sur 100",
+    "source": "Source : <link>{name}</link>",
+    "showAll": "Tout afficher ({count})",
+    "showLess": "Afficher moins",
+    "noFigure": "Il n’y a pas encore de chiffre pour ce critère ici.",
+    "compareWith": "Comparer avec",
+    "near": "Ses voisins",
+    "city": "Tout Paris",
+    "verdict": {
+      "near": {
+        "all": "le {place} devance ses {of} voisins.",
+        "some": "le {place} devance {won} de ses {of} voisins.",
+        "none": "le {place} passe après ses {of} voisins."
+      },
+      "city": {
+        "all": "le {place} devance les {of} autres.",
+        "some": "le {place} devance {won} des {of} autres.",
+        "none": "le {place} passe après les {of} autres."
+      },
+      "unknown": "pas encore de chiffre pour le {place}."
+    },
     "housing": {
-      "medianPrice": "Prix médian au m²",
       "yoyChange": "Évolution annuelle",
       "transactions": "Transactions"
     },
     "income": {
-      "medianHousehold": "Revenu médian",
       "povertyRate": "Taux de pauvreté"
     },
-    "scoreOverview": "Vue d'ensemble",
-    "dimensionRank": "#{rank} sur {total}",
-    "parisMedian": "Médiane Paris",
-    "breakdown": "Répartition",
-    "crimeBreakdown": "Infractions par type",
-    "cases": "cas",
-    "safety": {
-      "crimeRate": "Délits pour 1 000 hab."
-    },
     "transport": {
-      "stationsPerKm2": "Stations par km²",
-      "metroLines": "Lignes de métro"
+      "lines": "Lignes de métro et RER"
     },
     "nightlife": {
       "restaurantsPerKm2": "Restaurants par km²",
-      "barsPerKm2": "Bars par km²",
-      "cafesPerKm2": "Cafés par km²"
+      "barsAndCafes": "Bars et cafés par km²"
     },
     "greenSpace": {
-      "m2PerResident": "m² par habitant",
-      "totalArea": "Surface totale",
       "parkCount": "Nombre de parcs"
     },
     "noise": {
-      "dayExposure": "Exposition jour (Lden)",
       "nightExposure": "Exposition nuit"
     },
     "amenities": {
@@ -136,7 +140,6 @@
     },
     "culture": {
       "total": "Lieux culturels",
-      "perKm2": "Par km²",
       "per10k": "Pour 10 000 hab.",
       "libraries": "Bibliothèques",
       "heritage": "Lieux patrimoniaux",
@@ -147,7 +150,6 @@
     },
     "sports": {
       "total": "Équipements sportifs",
-      "perKm2": "Par km²",
       "per10k": "Pour 10 000 hab.",
       "fitness": "Salles de remise en forme",
       "tennis": "Courts de tennis",
@@ -156,6 +158,23 @@
       "combat": "Sports de combat",
       "athletics": "Athlétisme",
       "teamSports": "Sports collectifs"
+    },
+    "crime": {
+      "Cambriolages de logement": "Cambriolages de logement",
+      "Destructions et dégradations volontaires": "Destructions et dégradations volontaires",
+      "Escroqueries et fraudes aux moyens de paiement": "Escroqueries et fraudes aux moyens de paiement",
+      "Trafic de stupéfiants": "Trafic de stupéfiants",
+      "Usage de stupéfiants": "Usage de stupéfiants",
+      "Usage de stupéfiants (AFD)": "Usage de stupéfiants, amende forfaitaire",
+      "Violences physiques hors cadre familial": "Violences physiques hors cadre familial",
+      "Violences physiques intrafamiliales": "Violences physiques intrafamiliales",
+      "Violences sexuelles": "Violences sexuelles",
+      "Vols avec armes": "Vols avec armes",
+      "Vols d'accessoires sur véhicules": "Vols d'accessoires sur véhicules",
+      "Vols dans les véhicules": "Vols dans les véhicules",
+      "Vols de véhicule": "Vols de véhicule",
+      "Vols sans violence contre des personnes": "Vols sans violence contre des personnes",
+      "Vols violents sans arme": "Vols violents sans arme"
     }
   },
   "localeSwitcher": {

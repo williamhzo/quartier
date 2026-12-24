@@ -7,8 +7,29 @@ export function dimensionFact(
   locale: string,
 ): string | null {
   const v = rawValue(a, key);
-  if (v == null) return null;
+  return v == null ? null : formatFact(v, key, locale);
+}
 
+/** The middle arrondissement's figure, formatted the same way. */
+export function medianFact(
+  all: Arrondissement[],
+  key: DimensionKey,
+  locale: string,
+): string | null {
+  const values = all
+    .map((a) => rawValue(a, key))
+    .filter((v): v is number => v != null)
+    .sort((a, b) => a - b);
+  if (values.length === 0) return null;
+  const mid = Math.floor(values.length / 2);
+  return formatFact(
+    values.length % 2 ? values[mid] : (values[mid - 1] + values[mid]) / 2,
+    key,
+    locale,
+  );
+}
+
+function formatFact(v: number, key: DimensionKey, locale: string) {
   const tag = locale === "fr" ? "fr-FR" : "en-US";
   if (key === "housing" || key === "income")
     return v.toLocaleString(tag, {
