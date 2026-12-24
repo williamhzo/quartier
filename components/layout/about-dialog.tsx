@@ -21,7 +21,7 @@ const X_URL = "https://x.com/williamhzo";
 // The nav is on every page, so the sum and its data wait until they're wanted.
 const loadSum = () => import("./about-sum");
 const AboutSum = dynamic(loadSum, {
-  loading: () => <div className="h-128" />,
+  loading: () => <div className="h-128 sm:h-109" />,
 });
 
 export function AboutDialog({ className }: { className?: string }) {

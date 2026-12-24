@@ -94,7 +94,7 @@ export default function AboutSum() {
 
   return (
     <>
-      <p className="text-2xl font-semibold tracking-tight sm:text-3xl lg:pr-10">
+      <p className="text-xl font-semibold tracking-tight lg:pr-10">
         <span className="text-muted-foreground">
           {t("for")}{" "}
           <InlineSelect
@@ -145,7 +145,7 @@ export default function AboutSum() {
       </div>
 
       <table className="mt-2 w-full text-base sm:text-sm">
-        <thead className="text-muted-foreground text-sm">
+        <thead className="text-muted-foreground text-sm sm:text-xs">
           <tr className="border-foreground/10 border-b *:py-2 *:font-normal *:whitespace-nowrap">
             <th scope="col" className="text-left">
               {t("measure")}
@@ -247,7 +247,7 @@ function MeasureRow({
             <p className="font-semibold">{tDimensions(row.key)}</p>
             {/* Zero width lets this line run under the figures on a phone. */}
             <div className="w-0">
-              <p className="text-muted-foreground w-[calc(100vw-5.75rem)] text-sm tabular-nums sm:w-max">
+              <p className="text-muted-foreground w-[calc(100vw-5.75rem)] text-sm tabular-nums sm:w-max sm:text-xs">
                 {dimensionFact(place, row.key, locale)} {tUnits(row.key)}
                 <span aria-hidden="true"> · </span>
                 <ExternalLink href={source.url}>{source.short}</ExternalLink>
@@ -296,13 +296,13 @@ function InlineSelect({
   onChange: (value: string) => void;
 }) {
   return (
-    <span className="inline-grid max-w-full grid-cols-[minmax(0,1fr)_--spacing(6)] items-center align-bottom">
+    <span className="inline-grid max-w-full grid-cols-[minmax(0,1fr)_--spacing(5)] items-center align-bottom">
       <select
         name={name}
         aria-label={label}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="text-primary decoration-primary/30 hover:decoration-primary focus-visible:outline-primary col-span-full row-start-1 [field-sizing:content] cursor-pointer appearance-none rounded-md bg-transparent pr-6 tracking-tight underline decoration-2 underline-offset-6 focus-visible:outline-2"
+        className="text-primary decoration-primary/30 hover:decoration-primary focus-visible:outline-primary col-span-full row-start-1 [field-sizing:content] cursor-pointer appearance-none rounded-md bg-transparent pr-5 tracking-tight underline decoration-2 underline-offset-4 focus-visible:outline-2"
       >
         {options.map(([v, text]) => (
           <option key={v} value={v} className="text-foreground text-base">
@@ -312,7 +312,7 @@ function InlineSelect({
       </select>
       <ChevronDown
         aria-hidden="true"
-        className="stroke-primary pointer-events-none col-start-2 row-start-1 size-5 justify-self-end"
+        className="stroke-primary pointer-events-none col-start-2 row-start-1 size-4 justify-self-end"
       />
     </span>
   );
