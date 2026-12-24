@@ -1,7 +1,6 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Info } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { LocaleSwitcher } from "./locale-switcher";
 import { AboutDialog } from "./about-dialog";
@@ -39,12 +38,7 @@ export function Nav() {
               {link.label}
             </Link>
           ))}
-          <AboutDialog>
-            <button className="text-muted-foreground hover:text-foreground cursor-pointer text-sm tracking-wide transition-colors">
-              <Info className="size-4 md:hidden" />
-              <span className="hidden md:inline">{t("about")}</span>
-            </button>
-          </AboutDialog>
+          <AboutDialog className="text-muted-foreground hover:text-foreground aria-expanded:text-foreground cursor-pointer text-sm tracking-wide whitespace-nowrap transition-colors" />
         </div>
       </div>
       <LocaleSwitcher />

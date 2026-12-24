@@ -16,10 +16,29 @@
   },
   "about": {
     "title": "About Quartier",
-    "tagline": "Everyone who's lived in Paris has opinions about which arrondissement is best. Quartier replaces those opinions with data (so you can argue about the data instead).",
-    "body": "Pick a profile and see how each arrondissement scores across 10 dimensions: housing, crime, metro access, nightlife, income, noise, green space, and more. All scores derived from open data by data.gouv.fr, INSEE, and the City of Paris.",
-    "note": "These scores are opinionated proxies, not judgments about the worth of a neighborhood or the people who live there.",
-    "openSource": "Open source, contributions welcome on"
+    "opinions": "Everyone who’s lived in Paris has opinions about which arrondissement is best.",
+    "data": "Quartier replaces those opinions with data (so you can argue about the data instead).",
+    "openSource": "Open source, contributions welcome on",
+    "author": "@williamhzo on X",
+    "for": "For",
+    "the": "the",
+    "scores": "scores {score}.",
+    "personas": {
+      "tourist": "a tourist",
+      "youngPro": "a young professional",
+      "family": "a family",
+      "business": "a business owner"
+    },
+    "profile": "Profile",
+    "arrondissement": "Arrondissement",
+    "explain": "Each figure becomes a score, from 0 for the worst of the twenty to 100 for the best. Points are score times weight.",
+    "measure": "Measure",
+    "score": "Score",
+    "weight": "Weight",
+    "points": "Points",
+    "more": "See more",
+    "less": "See less",
+    "total": "Total out of 100"
   },
   "dimensions": {
     "housing": "Housing",
@@ -198,7 +217,8 @@
     "na": "N/A",
     "noData": "Data not yet available",
     "loading": "Loading...",
-    "close": "Close"
+    "close": "Close",
+    "newTab": "(opens in a new tab)"
   },
   "explore": {
     "for": {

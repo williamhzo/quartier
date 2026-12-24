@@ -49,7 +49,7 @@ Everything is from French government's open data:
 - Noise: [Bruitparif / Ville de Paris](https://www.data.gouv.fr/fr/datasets/bruit-routier-exposition-des-parisien-ne-s-aux-depassements-des-seuils-nocturne-ou-journee-complete/) (road noise exposure)
 - Green space: [opendata.paris.fr](https://opendata.paris.fr/explore/dataset/espaces_verts/) (park polygons, clipped per arrondissement)
 - Amenities: [INSEE BPE](https://www.data.gouv.fr/fr/datasets/base-permanente-des-equipements-1/) (pharmacies, doctors, schools, gyms, cinemas). Parser source: [OpenDataSoft BPE](https://public.opendatasoft.com/explore/dataset/buildingref-france-bpe-all-millesime/)
-- Culture: [INSEE BPE](https://www.insee.fr/fr/statistiques/fichier/3232691/correspondance_sous_domaine_fonction_type_equipement_2023.htm) (cinemas, libraries, heritage, live performance venues, archives, museums)
+- Culture: [Basilic](https://data.culture.gouv.fr/explore/dataset/base-des-lieux-et-des-equipements-culturels/) (Ministry of Culture: cinemas, libraries, heritage, live performance venues, archives, museums)
 - Sports facilities: [Data ES](https://equipements.sports.gouv.fr/explore/assets/data-es/) (Ministry of Sports). [API](https://equipements.sports.gouv.fr/api/explore/v2.1/catalog/datasets/data-es/records), also on [data.gouv.fr](https://www.data.gouv.fr/datasets/recensement-des-equipements-sportifs-espaces-et-sites-de-pratiques)
 - Nightlife: [Base SIRENE stock files](https://www.data.gouv.fr/fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/) for restaurants, bars, cafes
 - Arrondissement boundaries: [opendata.paris.fr](https://opendata.paris.fr/explore/dataset/arrondissements/)

@@ -16,10 +16,29 @@
   },
   "about": {
     "title": "À propos de Quartier",
-    "tagline": "Tout le monde a un avis sur le meilleur arrondissement de Paris. Quartier remplace ces avis par des données (et après, on se dispute sur les données).",
-    "body": "Choisissez un profil et comparez les arrondissements sur 10 dimensions : logement, sécurité, accès métro, vie nocturne, revenus, bruit, espaces verts et le reste. Scores calculés à partir des données ouvertes de data.gouv.fr, l'INSEE et la Ville de Paris.",
-    "note": "Ces scores sont des proxys assumés, pas des jugements sur la valeur d'un quartier ou des gens qui y vivent.",
-    "openSource": "Open source, contributions bienvenues sur"
+    "opinions": "Tout le monde a un avis sur le meilleur arrondissement de Paris.",
+    "data": "Quartier remplace ces avis par des données (et après, on se dispute sur les données).",
+    "openSource": "Open source, contributions bienvenues sur",
+    "author": "@williamhzo sur X",
+    "for": "Pour",
+    "the": "le",
+    "scores": "obtient {score}.",
+    "personas": {
+      "tourist": "un touriste",
+      "youngPro": "un jeune actif",
+      "family": "une famille",
+      "business": "un entrepreneur"
+    },
+    "profile": "Profil",
+    "arrondissement": "Arrondissement",
+    "explain": "Chaque chiffre devient un score, de 0 pour le dernier des vingt à 100 pour le premier. Les points, c’est le score multiplié par le poids.",
+    "measure": "Critère",
+    "score": "Score",
+    "weight": "Poids",
+    "points": "Points",
+    "more": "Voir plus",
+    "less": "Voir moins",
+    "total": "Total sur 100"
   },
   "dimensions": {
     "housing": "Logement",
@@ -198,7 +217,8 @@
     "na": "N/A",
     "noData": "Données pas encore disponibles",
     "loading": "Chargement...",
-    "close": "Fermer"
+    "close": "Fermer",
+    "newTab": "(nouvel onglet)"
   },
   "explore": {
     "for": {
