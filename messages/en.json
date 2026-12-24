@@ -84,47 +84,51 @@
   },
   "detail": {
     "backToMap": "Back to map",
-    "scores": "Scores",
-    "rawValues": "Raw values",
-    "viewDetails": "View details",
-    "viewFull": "View full details",
     "share": "Copy link",
     "copied": "Copied!",
-    "outOf": "out of 20",
+    "overall": "Overall",
+    "overallMeasure": "all ten measures, weighted equally",
+    "median": "The Paris median is {value}.",
+    "score": "Score",
+    "scoreValue": "{score} out of 100",
+    "source": "Source: <link>{name}</link>",
+    "showAll": "Show all {count}",
+    "showLess": "Show fewer",
+    "noFigure": "There is no figure for this measure here yet.",
+    "compareWith": "Compare with",
+    "near": "Neighbors",
+    "city": "All of Paris",
+    "verdict": {
+      "near": {
+        "all": "the {place} beats all {of} of its neighbors.",
+        "some": "the {place} beats {won} of its {of} neighbors.",
+        "none": "the {place} trails all {of} of its neighbors."
+      },
+      "city": {
+        "all": "the {place} beats all {of} others.",
+        "some": "the {place} beats {won} of the other {of}.",
+        "none": "the {place} trails all {of} others."
+      },
+      "unknown": "there is no figure for the {place} yet."
+    },
     "housing": {
-      "medianPrice": "Median price per m²",
       "yoyChange": "Year-over-year change",
       "transactions": "Transactions"
     },
     "income": {
-      "medianHousehold": "Median household income",
       "povertyRate": "Poverty rate"
     },
-    "scoreOverview": "Score overview",
-    "dimensionRank": "#{rank} of {total}",
-    "parisMedian": "Paris median",
-    "breakdown": "Breakdown",
-    "crimeBreakdown": "Crime by type",
-    "cases": "cases",
-    "safety": {
-      "crimeRate": "Crimes per 1,000 residents"
-    },
     "transport": {
-      "stationsPerKm2": "Stations per km²",
-      "metroLines": "Metro lines"
+      "lines": "Metro and RER lines"
     },
     "nightlife": {
       "restaurantsPerKm2": "Restaurants per km²",
-      "barsPerKm2": "Bars per km²",
-      "cafesPerKm2": "Cafés per km²"
+      "barsAndCafes": "Bars and cafés per km²"
     },
     "greenSpace": {
-      "m2PerResident": "m² per resident",
-      "totalArea": "Total area",
       "parkCount": "Parks"
     },
     "noise": {
-      "dayExposure": "Day exposure (Lden)",
       "nightExposure": "Night exposure"
     },
     "amenities": {
@@ -136,7 +140,6 @@
     },
     "culture": {
       "total": "Cultural buildings",
-      "perKm2": "Per km²",
       "per10k": "Per 10k residents",
       "libraries": "Libraries",
       "heritage": "Heritage venues",
@@ -147,7 +150,6 @@
     },
     "sports": {
       "total": "Facilities",
-      "perKm2": "Per km²",
       "per10k": "Per 10k residents",
       "fitness": "Fitness rooms",
       "tennis": "Tennis courts",
@@ -156,6 +158,23 @@
       "combat": "Combat sports",
       "athletics": "Athletics",
       "teamSports": "Team sports"
+    },
+    "crime": {
+      "Cambriolages de logement": "Home burglary",
+      "Destructions et dégradations volontaires": "Vandalism",
+      "Escroqueries et fraudes aux moyens de paiement": "Fraud and scams",
+      "Trafic de stupéfiants": "Drug dealing",
+      "Usage de stupéfiants": "Drug use",
+      "Usage de stupéfiants (AFD)": "Drug use, settled by fine",
+      "Violences physiques hors cadre familial": "Assault outside the family",
+      "Violences physiques intrafamiliales": "Domestic violence",
+      "Violences sexuelles": "Sexual violence",
+      "Vols avec armes": "Armed robbery",
+      "Vols d'accessoires sur véhicules": "Theft of vehicle parts",
+      "Vols dans les véhicules": "Theft from vehicles",
+      "Vols de véhicule": "Vehicle theft",
+      "Vols sans violence contre des personnes": "Pickpocketing and theft",
+      "Vols violents sans arme": "Unarmed robbery"
     }
   },
   "localeSwitcher": {

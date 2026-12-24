@@ -126,11 +126,17 @@ export function PlacePanel({
 }
 
 /** Named like the enamel plaques on Paris street corners. */
-export function Plaque({ number }: { number: number }) {
+export function Plaque({
+  number,
+  as: Tag = "h2",
+}: {
+  number: number;
+  as?: "h1" | "h2";
+}) {
   const t = useTranslations("explore");
   const locale = useLocale();
   return (
-    <h2 className="rounded-md bg-emerald-900 p-0.75 text-center text-white">
+    <Tag className="w-fit rounded-md bg-emerald-900 p-0.75 text-center text-white">
       <span className="flex flex-col rounded-[calc(var(--radius-md)-3px)] bg-blue-900 px-3.5 py-1.5 inset-ring inset-ring-white/60">
         <span className="text-xs text-white/85">
           {t("plaque", { ordinal: ordinalLabel(number, locale) })}
@@ -139,7 +145,7 @@ export function Plaque({ number }: { number: number }) {
           {officialName(number)}
         </span>
       </span>
-    </h2>
+    </Tag>
   );
 }
 

@@ -16,22 +16,6 @@ export function rankByDimension(
   return result;
 }
 
-export function dimensionMedian(
-  arrondissements: Arrondissement[],
-  key: DimensionKey,
-): number | null {
-  const scores = arrondissements
-    .map((a) => a.scores[key])
-    .filter((s): s is number => s != null)
-    .sort((a, b) => a - b);
-
-  if (scores.length === 0) return null;
-  const mid = Math.floor(scores.length / 2);
-  return scores.length % 2 === 0
-    ? (scores[mid - 1] + scores[mid]) / 2
-    : scores[mid];
-}
-
 export function computeComposite(
   scores: Record<DimensionKey, number | null>,
   weights: PersonaWeights,
